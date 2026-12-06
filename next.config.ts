@@ -5,6 +5,10 @@ const nextConfig: NextConfig = {
   cacheComponents: true,
   partialPrefetching: true,
   reactCompiler: true,
+  experimental: {
+    // Upgrade reminders for coding agents: security advisories only.
+    agentUpgrade: "security",
+  },
   // The Machine view: /profile.md, /projects/<slug>.md, /experience/<slug>.md
   // and /index.md come from one route handler, and so does `/` for agents
   // that ask for markdown.
